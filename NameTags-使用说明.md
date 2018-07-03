@@ -3,4 +3,4 @@
 
 #### [config.yml 配置](https://github.com/geekfrog/NameTags/blob/master/src/resources/config.yml)
 
-#### [packages.yml 配置](https://github.com/geekfrog/NameTags/blob/master/src/resources/tagNames.yml)
+#### [tagNames.yml 配置](https://github.com/geekfrog/NameTags/blob/master/src/resources/tagNames.yml)
